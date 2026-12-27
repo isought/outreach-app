@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outreach privacy policy</title>
+<meta name="description" content="What the Outreach Android app reads from Gmail, where it is kept, and how to delete it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Outreach privacy policy</h1>
+  <p class="quiet">Last updated December 26, 2026</p>
+  <p>This policy covers the Outreach app for Android. In short: the app reads the details around your emails, not their text, and keeps them on your phone. The developer never receives them.</p>
+
+  <h2>What the app reads</h2>
+  <p>When you connect Gmail, Google asks you to allow Outreach to view your email message metadata (the <code>gmail.metadata</code> permission). With it, the app reads:</p>
+  <ul>
+    <li>your Gmail address</li>
+    <li>for conversations that include an email you sent: sender and recipient names and addresses, subjects, dates, Gmail labels, and the technical headers that mark automatic replies and returned mail</li>
+  </ul>
+  <p>This permission doesn't include the text of your emails or their attachments, and it doesn't let the app send, change or delete email.</p>
+
+  <h2>What it's used for</h2>
+  <p>Only to show you which of your emails have a reply, which don't and how long they've waited, and to notify you about new replies.</p>
+
+  <h2>Where it's kept</h2>
+  <p>The app saves the list in its private storage on your phone: names, addresses, subjects, dates and your settings. It's left out of Android's backups. Google Play services on your phone manages the sign-in, and the app never sees your Google password.</p>
+
+  <h2>Who it's shared with</h2>
+  <p>No one. Outreach has no server, no ads and no analytics. The app sends requests to Google to read your Gmail details and manage your sign-in, and Google handles those under its own <a href="https://policies.google.com/privacy">privacy policy</a>. The data isn't sold, used for advertising, or used to train AI models, and the developer can't see it.</p>
+  <p>The app has a Details screen for solving connection problems. It leaves out email addresses, and nothing on it leaves your phone unless you copy and share it yourself.</p>
+
+  <h2>Google's rules</h2>
+  <p>Outreach's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>How to delete it</h2>
+  <ul>
+    <li>In the app, open Settings and tap "Disconnect and delete saved data". This deletes the list and asks Google to remove the app's access.</li>
+    <li>Uninstalling the app also deletes everything it saved.</li>
+    <li>You can remove the app's access yourself at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+  </ul>
+
+  <h2>Changes and questions</h2>
+  <p>If the app starts using data differently, this page will be updated first. Ask questions on the <a href="https://github.com/isought/outreach-app/issues">contact page</a>. Posts there are public, so please don't include private information.</p>
+</main>
+<footer><a href="./">About Outreach</a><a href="https://github.com/isought/outreach-app/issues">Contact</a></footer>
+</body>
+</html>

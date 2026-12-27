@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outreach: see who hasn't written back</title>
+<meta name="description" content="An Android app that shows which emails you sent have no reply, and how long each has waited.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>See who hasn't written back</h1>
+  <p>Outreach is an Android app for people who send a lot of first emails. It looks at the emails you've sent from Gmail and shows who replied, who didn't, and how long each one has been waiting.</p>
+
+  <ul class="waits" aria-label="Example of the list in the app, with made-up people">
+    <li class="late"><div>Karen Whitfield <span>12 days</span></div>
+      <svg aria-hidden="true"><line class="track" x1="0" y1="8" x2="100%" y2="8"/><line class="wait" x1="2" y1="8" x2="99%" y2="8"/><line class="due" x1="41.6%" y1="0" x2="41.6%" y2="16"/></svg></li>
+    <li class="late"><div>Luis Ortega <span>9 days</span></div>
+      <svg aria-hidden="true"><line class="track" x1="0" y1="8" x2="100%" y2="8"/><line class="wait" x1="2" y1="8" x2="75%" y2="8"/><line class="due" x1="41.6%" y1="0" x2="41.6%" y2="16"/></svg></li>
+    <li><div>Dana Kowalski <span>3 days</span></div>
+      <svg aria-hidden="true"><line class="track" x1="0" y1="8" x2="100%" y2="8"/><line class="wait" x1="2" y1="8" x2="25%" y2="8"/><line class="due" x1="41.6%" y1="0" x2="41.6%" y2="16"/></svg></li>
+  </ul>
+  <p class="quiet">Made-up people. The mark is day 5, when a follow-up is due.</p>
+
+  <h2>What it uses from Gmail</h2>
+  <p>With your permission, Outreach reads the details around your emails: who they're from and to, the subject, the date and Gmail's labels. It needs these to match each email you sent with its reply and count the days in between.</p>
+  <p>It can't read what your emails say, and it can't send, change or delete anything.</p>
+
+  <h2>Where it goes</h2>
+  <p>Your phone talks directly to Gmail. Outreach has no server and no account to create, so the list stays on your phone. You can disconnect and delete it at any time in Settings.</p>
+  <p><a href="privacy.html">Read the privacy policy</a></p>
+</main>
+<footer><a href="privacy.html">Privacy policy</a><a href="https://github.com/isought/outreach-app/issues">Contact</a></footer>
+</body>
+</html>
