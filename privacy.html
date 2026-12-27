@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Outreach privacy policy</title>
-<meta name="description" content="What the Outreach Android app reads from Gmail, where it is kept, and how to delete it.">
+<meta name="description" content="What the Outreach Android app reads and sends with Gmail, where data is kept, and how to delete it.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
   <h1>Outreach privacy policy</h1>
   <p class="quiet">Last updated December 26, 2026</p>
-  <p>This policy covers the Outreach app for Android. In short: the app reads the details around your emails, not their text, and keeps them on your phone. The developer never receives them.</p>
+  <p>This policy covers the Outreach app for Android. In short: the app reads the details around your emails, not their text. It sends an email only when you tap Send. Everything it saves stays on your phone, and the developer never receives it.</p>
 
   <h2>What the app reads</h2>
   <p>When you connect Gmail, Google asks you to allow Outreach to view your email message metadata (the <code>gmail.metadata</code> permission). With it, the app reads:</p>
@@ -19,16 +19,22 @@
     <li>your Gmail address</li>
     <li>for conversations that include an email you sent: sender and recipient names and addresses, subjects, dates, Gmail labels, and the technical headers that mark automatic replies and returned mail</li>
   </ul>
-  <p>This permission doesn't include the text of your emails or their attachments, and it doesn't let the app send, change or delete email.</p>
+  <p>This permission doesn't include the text of your emails or their attachments.</p>
+
+  <h2>What the app sends</h2>
+  <p>The first time you tap Send, Google asks you to allow Outreach to send email on your behalf (the <code>gmail.send</code> permission). The app uses it only for emails you've opened and tapped Send on, one at a time. It can't use it to read, change or delete email. If you never send from the app, it never asks.</p>
+
+  <h2>Plans you bring in</h2>
+  <p>You can paste, open or share an outreach plan into the app. It holds what you or your AI chat app wrote: names, email addresses, where each address was found, and the text of the emails. The app reads the clipboard only when you tap "Paste plan". If you use an AI chat app to write a plan, that app's own privacy policy covers what you type there.</p>
 
   <h2>What it's used for</h2>
-  <p>Only to show you which of your emails have a reply, which don't and how long they've waited, and to notify you about new replies.</p>
+  <p>To show you which of your emails have a reply, which don't and how long they've waited, to notify you about new replies, to warn you before you email someone twice, and to prepare and send the emails you choose. Nothing else.</p>
 
   <h2>Where it's kept</h2>
-  <p>The app saves the list in its private storage on your phone: names, addresses, subjects, dates and your settings. It's left out of Android's backups. Google Play services on your phone manages the sign-in, and the app never sees your Google password.</p>
+  <p>The app saves the list in its private storage on your phone: names, addresses, subjects, dates and your settings. It also saves your plans, including the text of the emails in them, until you remove them. All of this is left out of Android's backups. Google Play services on your phone manages the sign-in, and the app never sees your Google password.</p>
 
   <h2>Who it's shared with</h2>
-  <p>No one. Outreach has no server, no ads and no analytics. The app sends requests to Google to read your Gmail details and manage your sign-in, and Google handles those under its own <a href="https://policies.google.com/privacy">privacy policy</a>. The data isn't sold, used for advertising, or used to train AI models, and the developer can't see it.</p>
+  <p>Emails you send go to the person you address them to, through Gmail. Nothing else is shared. Outreach has no server, no ads and no analytics. The app sends requests to Google to read your Gmail details, send your emails and manage your sign-in, and Google handles those under its own <a href="https://policies.google.com/privacy">privacy policy</a>. The data isn't sold, used for advertising, or used to train AI models, and the developer can't see it.</p>
   <p>The app has a Details screen for solving connection problems. It leaves out email addresses, and nothing on it leaves your phone unless you copy and share it yourself.</p>
 
   <h2>Google's rules</h2>
@@ -36,8 +42,10 @@
 
   <h2>How to delete it</h2>
   <ul>
-    <li>In the app, open Settings and tap "Disconnect and delete saved data". This deletes the list and asks Google to remove the app's access.</li>
+    <li>In the app, open Settings and tap "Disconnect and delete saved data". This deletes the list and your plans, and asks Google to remove the app's access.</li>
+    <li>To delete one plan, open Plans and tap "Remove this plan".</li>
     <li>Uninstalling the app also deletes everything it saved.</li>
+    <li>Emails you've sent stay in your Gmail until you delete them there.</li>
     <li>You can remove the app's access yourself at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
   </ul>
 
